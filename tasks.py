@@ -63,15 +63,15 @@ def list_tasks(status=None, priority=None):
         values = []
 
         if status:
-            conditions.append("status = ?")
+            conditions.append(" status = ? ")
             values.append(status)
         
         if priority:
-            conditions.append("priority = ?")
+            conditions.append(" priority = ? ")
             values.append(priority)
 
         if conditions:
-            query += "WHERE "+ "AND ".join(conditions)
+            query += " WHERE "+ " AND ".join(conditions)
 
         query +=" ORDER BY id"
 
