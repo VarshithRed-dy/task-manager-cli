@@ -40,7 +40,7 @@ def add_task(title, priority = "medium", due_date = None):
         """, (title, priority, due_date, created_at))
 
         connection.commit()
-        print(f"Task added sucessfully.")
+        print(f"Task added successfully.")
     except Exception as error:
         print(f"Database error: {error}")
     finally:
@@ -111,7 +111,7 @@ def complete_task(task_id):
             connection.close()
 
 def delete_task(task_id):
-    conformation = input(f"Are you sure you want to delete task {task_id}? (y/n): ")
+    confirmation = input(f"Are you sure you want to delete task {task_id}? (y/n): ")
 
     if conformation.lower() != "y":
         print("Delete cancelled.")
@@ -133,7 +133,7 @@ def delete_task(task_id):
         if cursor.rowcount == 0:
             print(f"Error: No task found with id {task_id}")
         else:
-            print(f"Task {task_id} deleted sucessfully.")
+            print(f"Task {task_id} deleted successfully.")
     except Exception as error:
         print(f"Database error: {error}")
     finally:
@@ -189,7 +189,7 @@ def edit_task(task_id, title=None, priority=None, due_date = None):
         if cursor.rowcount == 0:
             print(f"No task found with id {task_id}.")
         else:
-            print(f"Task {task_id} updated sucessfully.")
+            print(f"Task {task_id} updated successfully.")
     except Exception as error:
         print(f"Database error: {error}")
     finally:
