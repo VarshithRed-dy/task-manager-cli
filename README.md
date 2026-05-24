@@ -41,7 +41,7 @@ task_manager/
 Clone the repository and move into the project folder:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/VarshithRed-dy/task-manager-cli.git
 cd task_manager
 ```
 
